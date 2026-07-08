@@ -1,0 +1,24 @@
+.wrapper {
+  background: rgba(0,0,0,0.18);
+  padding: 12px 0;
+}
+
+.crumbLink {
+  font-size: 0.82rem;
+  color: rgba(255,255,255,0.75);
+  text-decoration: none;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  transition: color 0.2s;
+}
+
+.crumbLink:hover {
+  color: #caf0f8;
+}
+
+.crumbActive {
+  font-size: 0.82rem !important;
+  color: rgba(255,255,255,0.45) !important;
+  font-weight: 400 !important;
+}

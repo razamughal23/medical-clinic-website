@@ -1,0 +1,132 @@
+.footer {
+  background: linear-gradient(180deg, #0d1b2e 0%, #0a1628 100%);
+  color: rgba(255,255,255,0.75);
+  padding-top: 80px;
+}
+
+.brand {
+  font-size: 1.5rem !important;
+  font-weight: 800 !important;
+  color: #fff !important;
+  letter-spacing: -0.03em;
+}
+
+.description {
+  font-size: 0.9rem !important;
+  color: rgba(255,255,255,0.65) !important;
+  line-height: 1.75 !important;
+  margin-top: 12px !important;
+}
+
+.columnTitle {
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+  color: #fff !important;
+  letter-spacing: 0.02em;
+  margin-bottom: 20px !important;
+  position: relative;
+  padding-bottom: 12px;
+}
+
+.columnTitle::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 36px;
+  height: 3px;
+  background: linear-gradient(90deg, #0077b6, #00b4d8);
+  border-radius: 2px;
+}
+
+.linkItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255,255,255,0.65);
+  text-decoration: none;
+  font-size: 0.88rem;
+  padding: 4px 0;
+  transition: color 0.2s;
+}
+
+.linkItem:hover {
+  color: #caf0f8;
+}
+
+.contactItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: 0.88rem;
+  color: rgba(255,255,255,0.65);
+}
+
+.contactIcon {
+  color: #00b4d8 !important;
+  font-size: 18px !important;
+  margin-top: 1px;
+  flex-shrink: 0;
+}
+
+.socialRow {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.socialBtn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.15) !important;
+  color: rgba(255,255,255,0.6) !important;
+  transition: all 0.25s ease !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.socialBtn:hover {
+  background: #0077b6 !important;
+  border-color: #0077b6 !important;
+  color: #fff !important;
+  transform: translateY(-3px);
+}
+
+.newsletterInput {
+  background: rgba(255,255,255,0.07) !important;
+  border-radius: 10px !important;
+  margin-bottom: 12px !important;
+}
+
+.newsletterInput input {
+  color: #fff !important;
+}
+
+.newsletterInput fieldset {
+  border-color: rgba(255,255,255,0.15) !important;
+}
+
+.bottom {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  margin-top: 64px;
+  padding: 24px 0;
+}
+
+.bottomText {
+  font-size: 0.82rem !important;
+  color: rgba(255,255,255,0.45) !important;
+}
+
+.bottomLink {
+  font-size: 0.82rem;
+  color: rgba(255,255,255,0.45);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.bottomLink:hover {
+  color: #caf0f8;
+}

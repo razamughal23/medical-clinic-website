@@ -1,0 +1,85 @@
+.card {
+  border-radius: 20px !important;
+  overflow: hidden !important;
+  border: 1px solid #e2e8f0 !important;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.1) !important;
+}
+
+.imageWrap {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+  display: block;
+}
+
+.imageWrap img {
+  transition: transform 0.5s ease !important;
+}
+
+.card:hover .imageWrap img {
+  transform: scale(1.05);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 40%, rgba(0,20,40,0.5) 100%);
+}
+
+.catChip {
+  position: absolute !important;
+  top: 14px !important;
+  left: 14px !important;
+  background: #0077b6 !important;
+  color: #fff !important;
+  font-size: 0.72rem !important;
+  font-weight: 600 !important;
+  z-index: 1;
+}
+
+.content {
+  padding: 22px !important;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-weight: 700 !important;
+  font-size: 1rem !important;
+  color: #1a1a2e !important;
+  line-height: 1.4 !important;
+  margin-bottom: 10px !important;
+  text-decoration: none;
+  transition: color 0.2s;
+  display: block;
+}
+
+.title:hover {
+  color: #0077b6 !important;
+}
+
+.excerpt {
+  color: #718096 !important;
+  font-size: 0.87rem !important;
+  line-height: 1.65 !important;
+  flex: 1;
+  margin-bottom: 16px !important;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 14px;
+  border-top: 1px solid #f0f0f0;
+  margin-top: auto;
+}

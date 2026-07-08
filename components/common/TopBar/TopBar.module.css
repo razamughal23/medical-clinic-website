@@ -1,0 +1,31 @@
+.topBar {
+  background: linear-gradient(90deg, #005a8e 0%, #0077b6 100%);
+  color: #fff;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.item {
+  color: rgba(255,255,255,0.88) !important;
+  font-size: 0.78rem !important;
+  letter-spacing: 0.01em;
+}
+
+.item a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.item a:hover {
+  color: #caf0f8;
+}
+
+.socialBtn {
+  color: rgba(255,255,255,0.7) !important;
+  transition: color 0.2s, transform 0.2s !important;
+}
+
+.socialBtn:hover {
+  color: #caf0f8 !important;
+  transform: translateY(-2px);
+}

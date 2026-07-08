@@ -1,0 +1,88 @@
+export const GALLERY_IMAGES = [
+  {
+    id: 1,
+    src: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&h=600&fit=crop',
+    thumb: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=400&h=300&fit=crop',
+    title: 'State-of-the-Art MRI Suite',
+    category: 'Facilities',
+  },
+  {
+    id: 2,
+    src: 'https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=800&h=600&fit=crop',
+    thumb: 'https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=400&h=300&fit=crop',
+    title: 'Modern Patient Rooms',
+    category: 'Facilities',
+  },
+  {
+    id: 3,
+    src: 'https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=800&h=600&fit=crop',
+    thumb: 'https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=400&h=300&fit=crop',
+    title: 'Advanced Surgical Suite',
+    category: 'Facilities',
+  },
+  {
+    id: 4,
+    src: 'https://images.unsplash.com/photo-1631217872822-8e63a68c1e05?w=800&h=600&fit=crop',
+    thumb: 'https://images.unsplash.com/photo-1631217872822-8e63a68c1e05?w=400&h=300&fit=crop',
+    title: 'Oncology Treatment Center',
+    category: 'Departments',
+  },
+  {
+    id: 5,
+    src: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&h=600&fit=crop',
+    thumb: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=400&h=300&fit=crop',
+    title: 'Cardiac Catheterization Lab',
+    category: 'Departments',
+  },
+  {
+    id: 6,
+    src: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&h=600&fit=crop',
+    thumb: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400&h=300&fit=crop',
+    title: 'Medical Research Laboratory',
+    category: 'Research',
+  },
+  {
+    id: 7,
+    src: 'https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=800&h=600&fit=crop',
+    thumb: 'https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=400&h=300&fit=crop',
+    title: 'Pediatric Care Ward',
+    category: 'Departments',
+  },
+  {
+    id: 8,
+    src: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=800&h=600&fit=crop',
+    thumb: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=400&h=300&fit=crop',
+    title: 'Emergency Department',
+    category: 'Facilities',
+  },
+  {
+    id: 9,
+    src: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=800&h=600&fit=crop',
+    thumb: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=300&fit=crop',
+    title: 'Specialist Consultation Room',
+    category: 'Team',
+  },
+  {
+    id: 10,
+    src: 'https://images.unsplash.com/photo-1630339083957-f5a53c4a5b71?w=800&h=600&fit=crop',
+    thumb: 'https://images.unsplash.com/photo-1630339083957-f5a53c4a5b71?w=400&h=300&fit=crop',
+    title: 'Pharmacy & Dispensary',
+    category: 'Facilities',
+  },
+  {
+    id: 11,
+    src: 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=800&h=600&fit=crop',
+    thumb: 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=400&h=300&fit=crop',
+    title: 'Physical Therapy Center',
+    category: 'Departments',
+  },
+  {
+    id: 12,
+    src: 'https://images.unsplash.com/photo-1504813184591-01572f98c85f?w=800&h=600&fit=crop',
+    thumb: 'https://images.unsplash.com/photo-1504813184591-01572f98c85f?w=400&h=300&fit=crop',
+    title: 'Dermatology Suite',
+    category: 'Departments',
+  },
+];
+
+export const GALLERY_CATEGORIES = ['All', 'Facilities', 'Departments', 'Team', 'Research'];

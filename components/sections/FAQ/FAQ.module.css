@@ -1,0 +1,55 @@
+.section {
+  padding: 100px 0;
+  background: #fff;
+}
+
+.overline {
+  font-size: 0.78rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.15em !important;
+  color: #0077b6 !important;
+  display: block;
+  margin-bottom: 12px !important;
+}
+
+.heading {
+  font-size: clamp(1.8rem, 3.5vw, 2.4rem) !important;
+  font-weight: 800 !important;
+  color: #0d1b2e !important;
+  letter-spacing: -0.02em !important;
+  line-height: 1.2 !important;
+  margin-bottom: 16px !important;
+}
+
+.accent {
+  background: linear-gradient(135deg, #0077b6, #00b4d8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtext {
+  color: #718096 !important;
+  font-size: 1rem !important;
+  line-height: 1.75 !important;
+}
+
+.accordion {
+  border: 1px solid #e2e8f0 !important;
+  margin-bottom: 10px !important;
+  border-radius: 12px !important;
+  overflow: hidden;
+  transition: box-shadow 0.2s ease !important;
+}
+
+.accordion:hover {
+  box-shadow: 0 4px 16px rgba(0,119,182,0.08) !important;
+}
+
+.summary {
+  padding: 16px 20px !important;
+}
+
+.summary .MuiAccordionSummary-expandIconWrapper {
+  color: #0077b6;
+}

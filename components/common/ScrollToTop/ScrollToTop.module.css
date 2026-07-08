@@ -1,0 +1,14 @@
+.fab {
+  position: fixed !important;
+  bottom: 32px !important;
+  right: 32px !important;
+  z-index: 9999;
+  background: linear-gradient(135deg, #0077b6, #00b4d8) !important;
+  box-shadow: 0 4px 20px rgba(0,119,182,0.4) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.fab:hover {
+  transform: translateY(-3px) scale(1.05) !important;
+  box-shadow: 0 8px 28px rgba(0,119,182,0.5) !important;
+}
